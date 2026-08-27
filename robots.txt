@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://barartecservicosadmr-spec.github.io/barartec-site/sitemap.xml
